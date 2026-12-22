@@ -62,3 +62,4 @@ Put it on an aux return, not on the insert, and set Mix to 100 percent from day 
 Valhalla Vintage Verb is a product of Valhalla DSP, LLC. All trademarks belong to their respective owners. This page is an independent write up and is not affiliated with or endorsed by the vendor.
 
 <!-- m:abb57a4755 -->
+
